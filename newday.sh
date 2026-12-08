@@ -28,7 +28,7 @@ while getopts "y:d:h" opt; do
                     exit 1
                     ;;
                 *) 
-                    day="${OPTARG}"
+                    printf -v day "%02d" "${OPTARG}"
                     echo "Day=${day}"
                     ;;
             esac
