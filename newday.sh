@@ -61,6 +61,6 @@ touch "${PATH_TO_MAKE}/input.txt"
 
 printf "#!/usr/bin/env bash\n\nINPUT=\"./example.txt\"\n#INPUT=\"./input.txt\"\n" > "${PATH_TO_MAKE}/part1.sh"
 printf "#!/usr/bin/env bash\n\nINPUT=\"./example.txt\"\n#INPUT=\"./input.txt\"\n" > "${PATH_TO_MAKE}/part2.sh"
-chmod +x "${PATH_TO_MAKE}/pt1.sh"
-chmod +x "${PATH_TO_MAKE}/pt2.sh"
+chmod +x "${PATH_TO_MAKE}/part1.sh"
+chmod +x "${PATH_TO_MAKE}/part2.sh"
 echo "Execute 'cd \"${PATH_TO_MAKE}\"' to get started"
